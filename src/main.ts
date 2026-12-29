@@ -22,6 +22,7 @@ const ownForm = $('own-form');
 const ownCv = $<HTMLTextAreaElement>('own-cv');
 const ownAdvert = $<HTMLTextAreaElement>('own-advert');
 let running: AbortController | null = null;
+let offered: boolean | null = null;
 
 interface Run { paper: Paper; title: string; session: ProviderSession; start: string; own: boolean }
 
@@ -105,9 +106,12 @@ $('to-own').addEventListener('click', openOwn);
 
 const follow = () => {
   drawAccount($('who'), client, client.state);
-  if (!running) {
+  // Drawn again only when the choice changes, so a tap or the focus on a button is never lost.
+  const live = answeringState(client.state) !== null;
+  if (!running && live !== offered) {
     drawActions(false);
   }
+  offered = live;
 };
 client.subscribe(follow);
 follow();
