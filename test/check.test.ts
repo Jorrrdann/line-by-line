@@ -13,8 +13,10 @@ test('a quote counts only when its words stand in the source in that order', () 
   assert.ok(!holds(LINE, ''));
 });
 
-test('a quote of one or two words proves nothing, except in a list or a short line', () => {
-  assert.ok(!saysEnough(LINE, 'Zendesk'));
+test('a quote of one or two words proves nothing, except a name, a list or a short line', () => {
+  assert.ok(!saysEnough(LINE, 'a day'));
+  assert.ok(!saysEnough(LINE, 'Answered'));
+  assert.ok(saysEnough(LINE, 'on Zendesk'));
   assert.ok(saysEnough('Zendesk, Excel, Google Sheets', 'Zendesk'));
   assert.ok(saysEnough('Fluent French', 'French'));
 });

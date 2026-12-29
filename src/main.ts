@@ -71,7 +71,8 @@ function runLive(): void {
   const answering = answeringState(client.state);
   if (answering) {
     void check({ paper: EXAMPLE, title: EXAMPLE.job, session: answering.session, own: false,
-      start: `${answering.providerName} is reading the example CV.` });
+      start: answering.model === 'free' ? 'A live AI is reading the example CV, through TensorPass’s free answers.'
+        : `${answering.providerName} is reading the example CV.` });
   }
 }
 

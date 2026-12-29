@@ -79,10 +79,12 @@ export class Stage {
     this.root.classList.add('running');
     this.root.classList.remove('done');
     this.say(words);
+    this.cv.classList.add('reading');
     this.root.scrollIntoView({ behavior: calm.matches ? 'auto' : 'smooth', block: 'start' });
   }
 
   end(): void {
+    this.cv.classList.remove('reading');
     this.root.classList.remove('running');
     this.root.classList.add('done');
     this.says.textContent = '';
@@ -104,6 +106,7 @@ export class Stage {
   }
 
   private async act(event: DeskEvent): Promise<void> {
+    this.cv.classList.remove('reading');
     switch (event.kind) {
       case 'needs':
         this.list(event.needs);

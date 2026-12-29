@@ -20,9 +20,10 @@ export function holds(source: string, quote: string): boolean {
   return wanted.length > 0 && ` ${words(source).join(' ')} `.includes(` ${wanted.join(' ')} `);
 }
 
-/** A quote of one or two words proves little, unless the line itself is that short or is a list of names. */
+/** A quote of one or two words proves little, unless it names a tool or a place, or the line is short or a list. */
 export function saysEnough(line: string, quote: string): boolean {
-  return words(quote).length >= 3 || words(line).length <= 3 || line.includes(',');
+  return words(quote).length >= 3 || words(line).length <= 3 || line.includes(',')
+    || names(` ${line}`).slice(1).some((name) => holds(quote, name));
 }
 
 const NUMBER_WORDS = new Set(('two three four five six seven eight nine ten eleven twelve fifteen twenty thirty forty '

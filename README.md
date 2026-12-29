@@ -1,5 +1,7 @@
 # Line by Line
 
+**[Open the live page](https://jorrrdann.github.io/line-by-line/)**
+
 Your own AI checks your CV against a job advert, one line at a time. Then the page checks your AI: a match counts only when its words are really in your CV.
 
 Built with [TensorPass AI Connect](https://github.com/tensorpass/aiconnect).
@@ -47,7 +49,8 @@ npm run dev
 
 - 9 automated tests cover the quote check, the invented number and name check, the correction of a false claim, and the full example through `runConversation`.
 - In Chrome at 390 and 1440 pixels wide: the example, a pasted CV and advert, an account that reached its limit, the Stop button and reduced motion.
-- The connected runs used a stand-in for AI Wallet that follows its page interface. A run with a real account still has to be done.
+- On an Android phone, on the live page: the example CV with a live AI, through TensorPass's free answers. It matched five of the seven requirements, and it corrected a quote that the page refused.
+- The runs with a pasted CV used a stand-in for AI Wallet that follows its page interface. A run with a visitor's own connected account still has to be done.
 
 ## AI models
 
