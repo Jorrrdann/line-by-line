@@ -54,6 +54,6 @@ npm run dev
 
 ## AI models
 
-Claude Opus 5.6: wrote the code, the tests, the design and this file, under Jordan's direction.
+Claude Opus 5.6 wrote the code.
 
 MIT License. AI Connect is Apache 2.0. The fonts Dela Gothic One and Atkinson Hyperlegible Next are under the SIL Open Font License.
