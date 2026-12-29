@@ -8,7 +8,7 @@ Built with [TensorPass AI Connect](https://github.com/tensorpass/aiconnect).
 
 ## Why I built it
 
-I run Paid Task Board, which helps people in Nigeria prepare for online work and apply for it. An AI that helps with a CV can invent things, such as a team you never led or a result you never had. The applicant is the one who pays for that in the interview.
+I run Paid Task Board, which helps job seekers prepare for online work and apply for it. An AI that helps with a CV can invent things, such as a team you never led or a result you never had. The applicant is the one who pays for that in the interview.
 
 AI Connect suits this problem for two reasons. A CV is private, so it should go to the account its owner already trusts. A free tool for job seekers also cannot pay for every answer.
 
