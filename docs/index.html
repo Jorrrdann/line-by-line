@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Line by Line: does your CV prove it?</title>
+  <meta name="description" content="Your own AI checks your CV against a job advert, and the page checks your AI. Built with TensorPass AI Connect.">
+  <meta name="theme-color" content="#93d5ff">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <script src="./config.js"></script>
+  <script type="module" crossorigin src="./assets/index-B17gRRwX.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CJxIpPQ9.css">
+</head>
+<body>
+  <a class="skip" href="#stage">Skip to the CV and the job</a>
+  <header class="top">
+    <a class="mark" href="./"><i aria-hidden="true"></i>Line by Line</a>
+    <button class="link" id="to-own" type="button">Check my own CV</button>
+  </header>
+  <main>
+    <section class="hero">
+      <h1>Does your CV prove it?</h1>
+      <div>
+        <p>Your own AI checks your CV against a job, one line at a time. Then this page checks your AI. If the words are not in your CV, the match is refused.</p>
+        <div class="actions" id="actions">
+          <button class="big" id="watch" type="button">Watch an example</button>
+          <button class="big plain" id="own" type="button">Check my own CV</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="stage" id="stage" aria-label="The CV and the job">
+      <article class="cv" id="cv" aria-label="The CV" tabindex="0"></article>
+      <p class="says" id="says" role="status"></p>
+      <article class="board" id="board" aria-label="What the job asks for" tabindex="0"></article>
+    </section>
+
+    <section class="result" id="result" hidden tabindex="-1" aria-label="The result"></section>
+
+    <section class="own" id="own-form" hidden tabindex="-1" aria-labelledby="own-title">
+      <h2 id="own-title">Check your own CV</h2>
+      <form id="form">
+        <label>Your CV<textarea id="own-cv" rows="10" required minlength="60" placeholder="Copy the text of your CV and paste it here"></textarea></label>
+        <label>The job advert<textarea id="own-advert" rows="10" required minlength="60" placeholder="Copy the text of the job advert and paste it here"></textarea></label>
+        <div class="who" id="who"></div>
+      </form>
+    </section>
+
+    <section class="how">
+      <h2>Who checks what</h2>
+      <div class="pair">
+        <div><h3>Your AI reads</h3><p>It finds the line in your CV that proves each requirement, says so when nothing does, and suggests clearer wording. It runs on the account you already have, through TensorPass AI Connect.</p></div>
+        <div><h3>This page checks</h3><p>It looks for every quote in your CV, word for word. It also refuses new wording that adds a number or a name your CV never mentions. No AI takes part in these checks.</p></div>
+        <div><h3>You decide</h3><p>The page can confirm that words are in your CV. It cannot know that they are true, or that an employer will agree. Read each match and keep only the wording you would say yourself.</p></div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p>Your CV goes from this browser to the AI account you choose. This page has no server of its own and keeps no copy.</p>
+    <p>Built by Jordan with <a href="https://github.com/tensorpass/aiconnect">TensorPass AI Connect</a>.</p>
+  </footer>
+</body>
+</html>
